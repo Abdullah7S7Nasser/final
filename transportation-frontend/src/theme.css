@@ -1,0 +1,72 @@
+:root {
+    /* Default Dark Theme */
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-card: rgba(30, 41, 59, 0.7);
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+
+    --primary: #8b5cf6;
+    --primary-glow: rgba(139, 92, 246, 0.5);
+
+    --secondary: #06b6d4;
+    --secondary-glow: rgba(6, 182, 212, 0.5);
+
+    --accent: #f43f5e;
+
+    --gradient-main: linear-gradient(135deg, #0f172a 0%, #1e1e2e 100%);
+    --gradient-card: linear-gradient(145deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.9));
+    --gradient-btn: linear-gradient(90deg, var(--primary), var(--secondary));
+
+    --glass-bg: rgba(30, 41, 59, 0.4);
+    --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="light"] {
+    /* Daylight Theme */
+    --bg-primary: #f8fafc;
+    /* Slate 50 */
+    --bg-secondary: #ffffff;
+    --bg-card: rgba(255, 255, 255, 0.8);
+
+    --text-primary: #0f172a;
+    /* Slate 900 */
+    --text-secondary: #475569;
+    /* Slate 600 */
+
+    --primary: #7c3aed;
+    /* Violet 600 */
+    --primary-glow: rgba(124, 58, 237, 0.3);
+
+    --secondary: #0891b2;
+    /* Cyan 600 */
+    --secondary-glow: rgba(8, 145, 178, 0.3);
+
+    --accent: #e11d48;
+    /* Rose 600 */
+
+    --gradient-main: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    --gradient-card: linear-gradient(145deg, #ffffff, #f1f5f9);
+
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: 1px solid rgba(0, 0, 0, 0.05);
+    --border-color: rgba(0, 0, 0, 0.05);
+    --shadow-color: rgba(0, 0, 0, 0.05);
+}
+
+body {
+    background-color: var(--bg-primary);
+    background-image: none;
+    /* Clean look for light mode */
+    color: var(--text-primary);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+[data-theme="dark"] body {
+    background-image:
+        radial-gradient(circle at 10% 20%, rgba(139, 92, 246, 0.15) 0%, transparent 20%),
+        radial-gradient(circle at 90% 80%, rgba(6, 182, 212, 0.15) 0%, transparent 20%);
+}

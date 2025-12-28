@@ -1,0 +1,151 @@
+.route-detail {
+    display: grid;
+    grid-template-columns: 450px 1fr;
+    height: calc(100vh - 80px);
+}
+
+.route-info {
+    background: #1a1a2e;
+    padding: 2rem;
+    overflow-y: auto;
+}
+
+.back-link {
+    color: #4da8da;
+    text-decoration: none;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.route-info h1 {
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.route-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.origin,
+.destination {
+    color: #4da8da;
+    font-weight: 600;
+}
+
+.arrow {
+    color: #888;
+}
+
+.route-desc {
+    color: #b8b8b8;
+    margin-bottom: 1.5rem;
+}
+
+.route-details {
+    background: #2a2a3e;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+.route-details p {
+    color: #b8b8b8;
+    margin: 0.5rem 0;
+}
+
+.btn-report {
+    background: #e67e22;
+    border: none;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 1rem;
+}
+
+.report-form {
+    background: #2a2a3e;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.report-form select,
+.report-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+    border: 1px solid #3a3a4a;
+    border-radius: 5px;
+    background: #12121a;
+    color: #fff;
+}
+
+.report-form button {
+    background: #4da8da;
+    border: none;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.reports-list {
+    margin-top: 1rem;
+}
+
+.report-item {
+    background: #2a2a3e;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+    border-left: 4px solid #4da8da;
+}
+
+.report-item.delay {
+    border-left-color: #e74c3c;
+}
+
+.report-item.traffic {
+    border-left-color: #f39c12;
+}
+
+.report-type {
+    display: inline-block;
+    background: #4da8da;
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.report-item p {
+    color: #b8b8b8;
+    margin: 0.5rem 0;
+}
+
+.report-item small {
+    color: #666;
+}
+
+.no-reports {
+    color: #666;
+    text-align: center;
+    padding: 2rem;
+}
+
+.route-map {
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .route-detail {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+    }
+}
